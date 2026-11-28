@@ -9,7 +9,7 @@ import { ServicesPreview } from "@/components/home/ServicesPreview";
 import { ContactCTA } from "@/components/home/ContactCTA";
 
 export const metadata = {
-  title: "Home | ANANDU. — Full Stack Web Developer",
+  title: "ANANDU. — Full Stack Web Developer",
   alternates: {
     canonical: "/",
   },
