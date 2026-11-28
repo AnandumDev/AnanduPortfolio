@@ -12,30 +12,33 @@ export const experiences = [
     company: "Seclob Technologies",
     designation: "Full Stack Web Developer", // TODO: Confirm exact official designation
     employmentType: "Full-Time",
-    period: "2024 – Present", // TODO: Replace with exact Month Year – Month Year / Present
-    durationLabel: "1–2 Years", // Editable summary badge
-    location: "Kerala, India", // TODO: Confirm exact office/remote location
+    period: "1–2 Years · Present",
+    durationLabel: "1–2 Years",
+    location: "Cyberpark, Calicut, Kerala, India",
     summary:
-      "Engineering and maintaining production web applications across frontend and backend stacks, collaborating on feature delivery, third-party API integrations, authentication, and database-driven business workflows.",
+      "Full Stack Web Developer building and maintaining production SaaS platforms and business applications across React, Next.js, Node.js, Express.js, and MongoDB, with hands-on experience in hospitality, HRM, and CRM platforms.",
     responsibilities: [
-      "Developing modern, responsive web applications tailored to real business workflows.",
-      "Building interactive user interfaces and reusable component systems using React and Next.js.",
-      "Implementing server-side logic, business rules, and scalable endpoints with Node.js and Express.js.",
-      "Integrating REST APIs cleanly with structured loading, validation, and error states.",
-      "Designing and managing MongoDB database operations, schemas, and query workflows.",
-      "Implementing user authentication and role-based access control across admin and staff modules.",
-      "Debugging production issues, resolving edge cases, and shipping incremental feature updates.",
-      "Collaborating on real business applications including CRM dashboards and multi-module systems.",
+      "Develop and maintain production SaaS platforms and business web applications across frontend and backend stacks.",
+      "Build modular, responsive interfaces and multi-role dashboards using React, Next.js, TypeScript, Redux Toolkit, Tailwind CSS, and Material UI.",
+      "Develop backend business logic, authentication systems, and RESTful APIs using Node.js and Express.js.",
+      "Design and manage MongoDB schemas, queries, and multi-tenant and role-scoped data workflows.",
+      "Implement granular role-based access control and permissions across admin, staff, HR, reception, and management modules.",
+      "Integrate third-party APIs and real-time services including Socket.IO, Firebase, Channex, WhatsApp Business API, Razorpay, PayPal, and AI services.",
+      "Troubleshoot production issues and deliver end-to-end improvements for real business workflows.",
     ],
     technologies: [
       "React",
       "Next.js",
-      "JavaScript",
+      "TypeScript",
+      "Redux Toolkit",
       "Node.js",
       "Express.js",
       "MongoDB",
+      "Socket.IO",
+      "Firebase",
       "REST APIs",
       "Tailwind CSS",
+      "Material UI",
     ],
   },
 ];

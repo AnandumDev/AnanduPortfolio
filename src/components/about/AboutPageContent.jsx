@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Code2, Compass, Cpu, Server } from "lucide-react";
+import { ArrowRight, Code2, Compass, Cpu, GraduationCap, Server } from "lucide-react";
 import { profile } from "@/data/profile";
 import { skillCategories, techStackStrip } from "@/data/skills";
 import { FadeIn, StaggerGrid, StaggerItem } from "@/components/ui/MotionPrimitives";
@@ -237,6 +237,38 @@ export function AboutPageContent({ hasProfilePhoto = false, hasResume = false })
                 >
                   {item.name}
                 </span>
+              ))}
+            </div>
+          </FadeIn>
+
+          {/* Education */}
+          <FadeIn delay={0.12} className="mt-14">
+            <span className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-400">
+              Academic Background
+            </span>
+            <h2 className="mt-2 text-2xl font-semibold tracking-tight text-[#F5F5F5] sm:text-3xl">
+              Education
+            </h2>
+            <div className="mt-6 grid gap-5 sm:grid-cols-2">
+              {profile.about.education.map((edu) => (
+                <div key={edu.degree} className="card-surface rounded-2xl p-6">
+                  <div className="flex items-start gap-3.5">
+                    <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-emerald-500/25 bg-emerald-500/10 text-emerald-400">
+                      <GraduationCap className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <h3 className="text-base font-semibold text-[#F5F5F5]">
+                        {edu.degree}
+                      </h3>
+                      <p className="mt-1 text-sm text-[#A1A1AA]">
+                        {edu.institution}
+                      </p>
+                      <span className="mt-2 inline-block rounded-full border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-0.5 font-mono text-xs text-emerald-400">
+                        {edu.period}
+                      </span>
+                    </div>
+                  </div>
+                </div>
               ))}
             </div>
           </FadeIn>

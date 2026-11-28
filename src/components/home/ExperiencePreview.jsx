@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Building2, Calendar, CheckCircle2 } from "lucide-react";
+import { ArrowRight, Building2, Calendar, CheckCircle2, MapPin } from "lucide-react";
 import { experiences } from "@/data/experience";
 import { FadeIn, HoverCard } from "@/components/ui/MotionPrimitives";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -35,6 +35,10 @@ export function ExperiencePreview() {
                     </h3>
                     <p className="mt-1 text-sm font-medium text-emerald-400">
                       {current.company}
+                    </p>
+                    <p className="mt-1 inline-flex items-center gap-1.5 text-xs text-[#A1A1AA]">
+                      <MapPin className="h-3.5 w-3.5 text-[#71717A]" />
+                      <span>{current.location}</span>
                     </p>
                   </div>
                 </div>

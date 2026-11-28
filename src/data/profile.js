@@ -14,7 +14,7 @@ export const profile = {
   title: "Full Stack Web Developer",
   experienceBadge: "1–2 Years of Professional Experience",
   currentCompany: "Seclob Technologies",
-  location: "Kerala, India", // Update with your exact city/region
+  location: "Mukkam, Kozhikode, Kerala, India",
 
   // Hero Copy
   heroGreeting: "Hello, I'm Anandu M",
@@ -106,6 +106,18 @@ export const profile = {
       "Next.js App Router & Performance",
       "REST API Design & Security",
       "Clean UI Systems with Tailwind CSS",
+    ],
+    education: [
+      {
+        degree: "Diploma — Mechanical Engineering",
+        institution: "KMCT Polytechnic College",
+        period: "2019–2022",
+      },
+      {
+        degree: "Higher Secondary — Commerce",
+        institution: "VHMHSS",
+        period: "2017–2019",
+      },
     ],
   },
 

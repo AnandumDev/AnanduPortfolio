@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { ArrowRight, Building2, Calendar, CheckCircle2, MapPin } from "lucide-react";
+import { ArrowRight, Building2, Calendar, CheckCircle2, GraduationCap, MapPin } from "lucide-react";
 import { experiences } from "@/data/experience";
+import { profile } from "@/data/profile";
 import { FadeIn, StaggerGrid, StaggerItem } from "@/components/ui/MotionPrimitives";
 import { ResumeButton } from "@/components/ui/ResumeButton";
 import { ContactCTA } from "@/components/home/ContactCTA";
@@ -133,6 +134,29 @@ export function ExperienceTimeline({ hasResume = false }) {
               ))}
             </StaggerGrid>
           </div>
+
+          <FadeIn delay={0.1} className="mt-14">
+            <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-400">
+              Education
+            </h2>
+            <div className="mt-4 grid gap-4 sm:grid-cols-2">
+              {profile.about.education.map((edu) => (
+                <div key={edu.degree} className="card-surface rounded-2xl p-6">
+                  <div className="flex items-start gap-3">
+                    <GraduationCap className="mt-0.5 h-5 w-5 shrink-0 text-emerald-400" />
+                    <div>
+                      <h3 className="text-base font-semibold text-[#F5F5F5]">
+                        {edu.degree}
+                      </h3>
+                      <p className="mt-1 text-sm text-[#A1A1AA]">
+                        {edu.institution} · {edu.period}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </FadeIn>
         </div>
       </section>
 
