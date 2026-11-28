@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" rx="20" fill="#101114"/>
+  <rect x="24" y="24" width="1152" height="702" rx="16" fill="#15171C" stroke="#272A34" stroke-width="1.5"/>
+  <!-- Top Tenant Selector -->
+  <rect x="56" y="52" width="240" height="44" rx="10" fill="#191B20" stroke="#22C55E" stroke-opacity="0.4"/>
+  <circle cx="80" cy="74" r="7" fill="#22C55E"/>
+  <rect x="98" y="69" width="142" height="10" rx="5" fill="#F5F5F5"/>
+  <rect x="320" y="52" width="180" height="44" rx="10" fill="#191B20" stroke="#272A34"/>
+  <rect x="344" y="69" width="112" height="10" rx="5" fill="#A1A1AA"/>
+  <rect x="976" y="52" width="168" height="44" rx="10" fill="#22C55E"/>
+  <rect x="1008" y="70" width="104" height="8" rx="4" fill="#101114"/>
+  <!-- Room Availability Grid -->
+  <rect x="56" y="124" width="720" height="568" rx="14" fill="#191B20" stroke="#272A34"/>
+  <rect x="84" y="152" width="210" height="12" rx="5" fill="#F5F5F5"/>
+  <rect x="84" y="176" width="280" height="8" rx="4" fill="#71717A"/>
+  <!-- Room Tiles Row 1 -->
+  <rect x="84" y="212" width="154" height="120" rx="10" fill="#20232A" stroke="#22C55E" stroke-opacity="0.45"/>
+  <rect x="100" y="232" width="56" height="10" rx="4" fill="#F5F5F5"/>
+  <rect x="100" y="254" width="88" height="7" rx="3" fill="#A1A1AA"/>
+  <rect x="100" y="294" width="76" height="20" rx="10" fill="#22C55E" fill-opacity="0.22"/>
+  <rect x="254" y="212" width="154" height="120" rx="10" fill="#20232A"/>
+  <rect x="270" y="232" width="56" height="10" rx="4" fill="#F5F5F5"/>
+  <rect x="270" y="254" width="94" height="7" rx="3" fill="#A1A1AA"/>
+  <rect x="270" y="294" width="76" height="20" rx="10" fill="#71717A" fill-opacity="0.25"/>
+  <rect x="424" y="212" width="154" height="120" rx="10" fill="#20232A" stroke="#22C55E" stroke-opacity="0.45"/>
+  <rect x="440" y="232" width="56" height="10" rx="4" fill="#F5F5F5"/>
+  <rect x="440" y="254" width="82" height="7" rx="3" fill="#A1A1AA"/>
+  <rect x="440" y="294" width="76" height="20" rx="10" fill="#22C55E" fill-opacity="0.22"/>
+  <rect x="594" y="212" width="154" height="120" rx="10" fill="#20232A" stroke="#22C55E" stroke-opacity="0.45"/>
+  <rect x="610" y="232" width="56" height="10" rx="4" fill="#F5F5F5"/>
+  <rect x="610" y="254" width="88" height="7" rx="3" fill="#A1A1AA"/>
+  <rect x="610" y="294" width="76" height="20" rx="10" fill="#22C55E" fill-opacity="0.22"/>
+  <!-- Room Tiles Row 2 -->
+  <rect x="84" y="352" width="154" height="120" rx="10" fill="#20232A"/>
+  <rect x="100" y="372" width="56" height="10" rx="4" fill="#F5F5F5"/>
+  <rect x="100" y="434" width="76" height="20" rx="10" fill="#71717A" fill-opacity="0.25"/>
+  <rect x="254" y="352" width="154" height="120" rx="10" fill="#20232A" stroke="#22C55E" stroke-opacity="0.45"/>
+  <rect x="270" y="372" width="56" height="10" rx="4" fill="#F5F5F5"/>
+  <rect x="270" y="434" width="76" height="20" rx="10" fill="#22C55E" fill-opacity="0.22"/>
+  <rect x="424" y="352" width="154" height="120" rx="10" fill="#20232A" stroke="#22C55E" stroke-opacity="0.45"/>
+  <rect x="440" y="372" width="56" height="10" rx="4" fill="#F5F5F5"/>
+  <rect x="440" y="434" width="76" height="20" rx="10" fill="#22C55E" fill-opacity="0.22"/>
+  <rect x="594" y="352" width="154" height="120" rx="10" fill="#20232A"/>
+  <rect x="610" y="372" width="56" height="10" rx="4" fill="#F5F5F5"/>
+  <rect x="610" y="434" width="76" height="20" rx="10" fill="#71717A" fill-opacity="0.25"/>
+  <!-- Bottom Calendar Strip -->
+  <rect x="84" y="498" width="664" height="164" rx="12" fill="#15171C" stroke="#272A34"/>
+  <rect x="108" y="526" width="320" height="24" rx="6" fill="#22C55E" fill-opacity="0.25"/>
+  <rect x="220" y="568" width="380" height="24" rx="6" fill="#22C55E" fill-opacity="0.5"/>
+  <rect x="150" y="610" width="260" height="24" rx="6" fill="#20232A"/>
+  <!-- Right Booking Summary -->
+  <rect x="800" y="124" width="344" height="568" rx="14" fill="#191B20" stroke="#272A34"/>
+  <rect x="828" y="152" width="160" height="12" rx="5" fill="#F5F5F5"/>
+  <rect x="828" y="196" width="288" height="84" rx="10" fill="#20232A"/>
+  <rect x="848" y="218" width="140" height="9" rx="4" fill="#F5F5F5"/>
+  <rect x="848" y="238" width="100" height="7" rx="3" fill="#22C55E"/>
+  <rect x="828" y="296" width="288" height="84" rx="10" fill="#20232A"/>
+  <rect x="848" y="318" width="128" height="9" rx="4" fill="#F5F5F5"/>
+  <rect x="848" y="338" width="110" height="7" rx="3" fill="#A1A1AA"/>
+  <rect x="828" y="396" width="288" height="84" rx="10" fill="#20232A"/>
+  <rect x="848" y="418" width="150" height="9" rx="4" fill="#F5F5F5"/>
+  <rect x="848" y="438" width="90" height="7" rx="3" fill="#22C55E"/>
+  <rect x="828" y="588" width="288" height="74" rx="12" fill="#22C55E" fill-opacity="0.14" stroke="#22C55E" stroke-opacity="0.35"/>
+  <rect x="848" y="612" width="140" height="10" rx="5" fill="#F5F5F5"/>
+  <rect x="848" y="632" width="96" height="8" rx="4" fill="#22C55E"/>
+  <text x="970" y="714" fill="#71717A" font-family="sans-serif" font-size="11">Hotel SaaS UI Preview</text>
+</svg>
